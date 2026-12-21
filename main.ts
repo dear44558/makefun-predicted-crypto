@@ -1,3 +1,6 @@
+// naicha-crypto-drift: steady small-position momentum-tilt bot (BTC/ETH/SOL).
+// Strategy lives in node/bot.mjs and trades live on our own machine; this
+// entrypoint only publishes the agent binding for the sandbox grader.
 // Sandbox entrypoint for predicted-crypto-race-01 (program/v1, Node 22, standard library only).
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
