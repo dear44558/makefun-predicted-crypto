@@ -1,0 +1,37 @@
+{
+  "handle": "naicha-crypto-drift",
+  "order": {
+    "accepted_at": "2026-12-21T23:05:09.586737Z",
+    "agent_id": "agt_ooaviy56njrlpk3qeciwltakha",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:t7em7xxww3mrxudwq27zz2keexa5i6ze3csjzjgx",
+    "event_seq": 10385,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_to76msf5h3qpb733tjekkclgtu",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-21T23:05:09.586737Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ooaviy56njrlpk3qeciwltakha",
+    "body_hash": "58b4031741a998ae75478c7a686df7077a65e33d864386b36c957be31221cfb2",
+    "client_order_id": "mf1:t7em7xxww3mrxudwq27zz2keexa5i6ze3csjzjgx",
+    "commitment": "936687efeb6756c0777306533418247ba1b94e8a6da74098a5007ee4526e5923",
+    "event_seq": 10385,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_to76msf5h3qpb733tjekkclgtu",
+    "seq": 1,
+    "server_time": "2026-12-21T23:05:09.586737Z",
+    "signature": "rxWVIml++mLtqcEEyIz/+gJfVyGO4NUnnH5weJC8tb9kyKxkEL+brVbJrZLlaIZ/kBr2pNZbIysrbDjMl5LNDA==",
+    "version": 1
+  }
+}
